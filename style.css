@@ -1,0 +1,63 @@
+.container{
+    display: flex;
+    gap: 20px;
+    background-color: black;
+
+}
+.btn{
+    text-align: center;
+    display: flex;
+}
+.center{
+    display: flex;
+    justify-content:flex-start;
+    gap: 50px;
+    flex-direction: row;
+    align-items: center;
+
+    
+}
+.all{
+    background-color: black;
+}
+.bb{
+    background-color: rgb(31, 28, 28);
+    width: 100%;
+    max-width: 500px;
+    border-radius:15px ;
+    margin-left: 15px;
+}
+.top2{
+    display: flex;
+    flex-direction: row-reverse;
+    font-size: large;
+    
+
+   
+    
+}
+ .contgrid{     
+    max-width: 1200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(12,1fr) ;
+    grid-template-rows:  repeat(3,1fr) ;
+    gap: 0;
+}
+     
+
+.item3{
+    grid-row: 1/3 ;
+    grid-column: 1/5 ;
+}
+.item2 {
+    grid-row: span 2 ;
+    grid-column: span 2 ;
+}
+.item1{
+    grid-row: span 2  ;
+    grid-column: span 2 ;
+}
+.main{
+    display: flex;
+}
